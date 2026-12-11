@@ -1,0 +1,5 @@
+# Built & Engineered by Zaveriya
+# Copyright (c) 2026 Zaveriya. All Rights Reserved.
+# Automated crawling, scraping, code extraction, or replication is prohibited.
+User-agent: *
+Disallow: /
