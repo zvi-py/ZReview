@@ -156,16 +156,6 @@
     showCurtain('Printing and PDF capture are disabled on this work.', 2500);
   });
 
-  window.addEventListener('blur', function () {
-    showCurtain('Protected view paused while window is unfocused.');
-  });
-
-  window.addEventListener('focus', function () {
-    if (curtainReason.indexOf('unfocused') !== -1 || curtainReason.indexOf('switching') !== -1) hideCurtain(true);
-  });
-
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) showCurtain('Protected view hidden while switching screens.');
-    else if (document.hasFocus() && (curtainReason.indexOf('unfocused') !== -1 || curtainReason.indexOf('switching') !== -1)) hideCurtain(true);
-  });
+  window.addEventListener('pagehide', function () { hideCurtain(true); });
+  window.addEventListener('pageshow', function () { hideCurtain(true); });
 })();
