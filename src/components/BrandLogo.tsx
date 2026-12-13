@@ -12,8 +12,8 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
 }) => {
   return (
     <img
-      src="/assets/aistudio/image_609bb21a.png"
-      alt="Z"
+      src="/assets/zreview-logo.png?v=20261213k"
+      alt="ZReview"
       width={size}
       height={size}
       className={`shrink-0 object-contain drop-shadow-xs transition-transform select-none ${className}`}
